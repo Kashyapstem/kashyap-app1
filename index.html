@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Education Department</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f6f9;
+        }
+
+        header {
+            background-color: #003366;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #0055a5;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav button {
+            background-color: white;
+            color: #0055a5;
+            border: none;
+            padding: 10px 20px;
+            margin: 5px;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        nav button:hover {
+            background-color: #ffcc00;
+            color: black;
+        }
+
+        section {
+            padding: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .action-btn {
+            background-color: #0055a5;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            margin-top: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .action-btn:hover {
+            background-color: #003366;
+        }
+
+        footer {
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Education Department</h1>
+    <p>Empowering Students for a Better Future</p>
+</header>
+
+<nav>
+    <button onclick="alert('Home Page')">Home</button>
+    <button onclick="alert('About Us Page')">About Us</button>
+    <button onclick="alert('Courses Page')">Courses</button>
+    <button onclick="alert('Admissions Page')">Admissions</button>
+    <button onclick="alert('Contact Page')">Contact</button>
+</nav>
+
+<section>
+    <div class="card">
+        <h2>About Our Department</h2>
+        <p>
+            The Education Department is committed to providing quality education,
+            promoting research, and developing professional skills.
+        </p>
+        <button class="action-btn">Learn More</button>
+    </div>
+
+    <div class="card">
+        <h2>Programs Offered</h2>
+        <ul>
+            <li>Bachelor of Education (B.Ed)</li>
+            <li>Master of Education (M.Ed)</li>
+            <li>Diploma in Teaching</li>
+            <li>Special Education Program</li>
+        </ul>
+        <button class="action-btn">View All Programs</button>
+    </div>
+
+    <div class="card">
+        <h2>Latest Announcements</h2>
+        <p>Admissions open for 2026 academic year.</p>
+        <p>Workshop on Modern Teaching Methods - March 15, 2026.</p>
+        <button class="action-btn">Read More</button>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Education Department | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
